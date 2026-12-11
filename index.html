@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="مطعم ورد - أطباق شهية وأجواء دافئة">
+    <title>مطعم ورد</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">🌸 مطعم ورد</a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#navMenu"
+                    aria-controls="navMenu" aria-expanded="false" aria-label="فتح القائمة">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#menu">قائمة الطعام</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">من نحن</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">تواصل معنا</a></li>
+                    <li class="nav-item">
+                        <button class="btn btn-warning ms-lg-3 mt-2 mt-lg-0"
+                                data-bs-toggle="modal" data-bs-target="#bookingModal">احجز طاولة</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    
+    <header id="home">
+        <div id="heroCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active" aria-label="الشريحة 1"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1" aria-label="الشريحة 2"></button>
+                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2" aria-label="الشريحة 3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="assets/images/hero-restaurant.jpg" class="d-block w-100 hero-img" alt="أجواء مطعم ورد">
+                    <div class="carousel-caption">
+                        <h2>أهلًا بكم في مطعم ورد</h2>
+                        <p>نكهات أصيلة بلمسة عصرية</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/hero-table.jpg" class="d-block w-100 hero-img" alt="طاولة مرتبة في المطعم">
+                    <div class="carousel-caption">
+                        <h2>أطباق طازجة كل يوم</h2>
+                        <p>نختار مكوناتنا بعناية</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/hero-dessert.jpg" class="d-block w-100 hero-img" alt="حلى التوت">
+                    <div class="carousel-caption">
+                        <h2>ختام حلو لوجبتك</h2>
+                        <p>حلويات تُحضَّر بحب</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">السابق</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">التالي</span>
+            </button>
+        </div>
+    </header>
+
+  
+    <section id="menu" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">قائمة الطعام</h2>
+                <p class="text-muted">اكتشفي أشهى ما نقدمه</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/salad.jpg" class="card-img-top dish-img" alt="سلطة متوسطية">
+                        <div class="card-body">
+                            <h5 class="card-title">سلطة متوسطية</h5>
+                            <p class="card-text">خضار طازجة وجبنة فيتا وزيتون مع صلصة البلسميك.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$12.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/pizza.jpg" class="card-img-top dish-img" alt="بيتزا مارغريتا">
+                        <div class="card-body">
+                            <h5 class="card-title">بيتزا مارغريتا</h5>
+                            <p class="card-text">بيتزا كلاسيكية بجبنة الموتزاريلا الطازجة والريحان وصلصة الطماطم.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$16.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/steak.jpg" class="card-img-top dish-img" alt="ستيك مشوي">
+                        <div class="card-body">
+                            <h5 class="card-title">ستيك مشوي</h5>
+                            <p class="card-text">لحم بقري فاخر مشوي بإتقان، يقدم مع خضار محمصة وزبدة الأعشاب.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$34.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/pasta.jpg" class="card-img-top dish-img" alt="معكرونة كريمية">
+                        <div class="card-body">
+                            <h5 class="card-title">معكرونة كريمية</h5>
+                            <p class="card-text">فيتوتشيني بصلصة كريمة غنية ورقائق جبنة البارميزان.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$22.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/salmon.jpg" class="card-img-top dish-img" alt="سلمون محمر">
+                        <div class="card-body">
+                            <h5 class="card-title">سلمون محمر</h5>
+                            <p class="card-text">سلمون أطلسي بصلصة الليمون والشبت، مع الهليون وأرز الكينوا.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$28.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="assets/images/chocolate-cake.jpg" class="card-img-top dish-img" alt="كيكة الشوكولاتة">
+                        <div class="card-body">
+                            <h5 class="card-title">كيكة الشوكولاتة الذائبة</h5>
+                            <p class="card-text">كيكة شوكولاتة غنية بقلب ذائب، تقدم مع آيس كريم الفانيلا.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">$10.99</span>
+                                <a href="#" class="btn btn-outline-success btn-sm">اطلب الآن</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-12 col-md-6">
+                    <img src="assets/images/about-chef.jpg" class="img-fluid rounded shadow" alt="الشيف يحضّر الطعام">
+                </div>
+                <div class="col-12 col-md-6">
+                    <h2 class="section-title">قصتنا</h2>
+                    <p class="lead">أطباق رائعة تمزج بين النكهات التقليدية وتقنيات الطهي الحديثة.</p>
+                    <p>نختار أطيب المكونات الطازجة، ونعدّ كل وجبة بحب واهتمام، لتكون تجربتك عندنا لا تُنسى.</p>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><span class="badge bg-success me-2">✓</span>مكونات طازجة</li>
+                        <li class="mb-2"><span class="badge bg-success me-2">✓</span>طهاة محترفون</li>
+                        <li class="mb-2"><span class="badge bg-success me-2">✓</span>أجواء دافئة ومريحة</li>
+                        <li class="mb-2"><span class="badge bg-success me-2">✓</span>قاعات خاصة للمناسبات</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking" class="py-5 text-center">
+        <div class="container">
+            <h2 class="section-title">احجز طاولتك</h2>
+            <p class="text-muted">احجز طاولتك الآن لتجربة طعام لا تُنسى</p>
+            <button class="btn btn-success btn-lg" data-bs-toggle="modal" data-bs-target="#bookingModal">احجز طاولة</button>
+        </div>
+    </section>
+
+    <div class="modal fade" id="bookingModal" tabindex="-1" aria-labelledby="bookingTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="bookingTitle">احجز طاولتك</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+                </div>
+
+                <form id="bookingForm">
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">الاسم</label>
+                            <input type="text" class="form-control" id="name" placeholder="اسمك الكامل" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">رقم الجوال</label>
+                            <input type="tel" class="form-control" id="phone" placeholder="05xxxxxxxx" required>
+                        </div>
+                        <div class="row">
+                            <div class="col-6 mb-3">
+                                <label for="date" class="form-label">التاريخ</label>
+                                <input type="date" class="form-control" id="date" required>
+                            </div>
+                            <div class="col-6 mb-3">
+                                <label for="time" class="form-label">الوقت</label>
+                                <input type="time" class="form-control" id="time" required>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="guests" class="form-label">عدد الأشخاص</label>
+                            <select class="form-select" id="guests">
+                                <option>2</option>
+                                <option>4</option>
+                                <option>6</option>
+                                <option>8 أو أكثر</option>
+                            </select>
+                        </div>
+                        <div id="bookingMsg" class="alert alert-success d-none" role="alert">
+                            تم استلام طلب الحجز، سنتواصل معك للتأكيد.
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">إلغاء</button>
+                        <button type="submit" class="btn btn-success">تأكيد الحجز</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <footer id="contact" class="bg-dark text-light pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-4">
+                    <h5 class="text-success">موقعنا</h5>
+                    <p class="mb-1">مدينة غزة، فلسطين</p>
+                    <p class="mb-1">الهاتف:
+                        <a href="tel:+970595076848" class="text-light" dir="ltr">0595076848</a>
+                    </p>
+                    <p class="mb-0">البريد:
+                        <a href="mailto:israanassar772@gmail.com" class="text-light">israanassar772@gmail.com</a>
+                    </p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5 class="text-success">ساعات العمل</h5>
+                    <p class="mb-1">السبت - الخميس: 10:00 صباحًا - 10:00 مساءً</p>
+                    <p class="mb-0">الجمعة: 1:00 ظهرًا - 11:00 مساءً</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <h5 class="text-success">تابعنا</h5>
+                    <p>تصميم وتطوير: إسراء نصار</p>
+                    <a href="https://www.linkedin.com/in/israa-nassar-4b2481363" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm me-1 mb-1">LinkedIn</a>
+                    <a href="https://www.behance.net/israanassar2" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm me-1 mb-1">Behance</a>
+                    <a href="https://github.com/israanassar772-collab" target="_blank" rel="noopener" class="btn btn-outline-light btn-sm mb-1">GitHub</a>
+                </div>
+            </div>
+            <hr class="mt-4">
+            <p class="text-center mb-0 small">
+                © 2026 تصميم إسراء نصار | موقع تجريبي لأغراض التعلّم - جامعة الأقصى
+            </p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // إظهار رسالة نجاح بدل إعادة تحميل الصفحة
+        document.getElementById('bookingForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            document.getElementById('bookingMsg').classList.remove('d-none');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

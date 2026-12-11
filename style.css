@@ -1,0 +1,53 @@
+html {
+    scroll-behavior: smooth;
+}
+
+
+section, header {
+    scroll-margin-top: 70px;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+.hero-img {
+    height: 85vh;
+    min-height: 400px;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.45);
+    border-radius: 12px;
+    padding: 15px;
+}
+
+.dish-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15) !important;
+}
+
+.section-title {
+    font-weight: 800;
+    color: #2e7d32;
+}
+
+.price {
+    font-weight: 700;
+    font-size: 1.2rem;
+    color: #2e7d32;
+}
+
+footer a {
+    text-decoration: none;
+}
