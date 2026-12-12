@@ -24,9 +24,7 @@ HTML5، CSS3، Bootstrap 5.3 (RTL)، JavaScript بسيط لنموذج الحجز
 
 ## الصور
 
-الصور من موقع [Unsplash](https://unsplash.com)، شكرًا للمصورين:
-Jason Leung، Raymond Yeung، Alexander Mils، Taylor Kiser، Sehoon Ye،
-Diego Arenas de Rodrigo، Hailey Tong، David B Townsend، Umesh Soni، Or Hakim.
+الصور من موقع [Unsplash](https://unsplash.com)
 
 ## ملاحظة
 
